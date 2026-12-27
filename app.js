@@ -1,3 +1,7 @@
+if (!window.SITE || !window.ARTICLES) {
+  document.body.innerHTML = '<div style="font-family:sans-serif;padding:32px;max-width:560px;margin:auto"><h2>Stories file did not load</h2><p>Make sure <b>articles.js</b> is in the same place as index.html (not inside a folder), then refresh.</p></div>';
+  throw new Error("articles.js missing");
+}
 (function () {
   var CATS = ["South Africa", "World", "Business", "Technology", "Sport", "Culture", "Lifestyle"];
   var S = window.SITE, A = window.ARTICLES;
